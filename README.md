@@ -1,4 +1,24 @@
-# Media Based Sentiment Analysis Platform
+# Media Bias Sentiment Analysis Platform
+
+An extensible Python text-analysis framework for comparing how different outlets cover the same story. The included example compares Chinese (CCTV, CGTN, China.org) and U.S./U.K. (CNN, New York Times, BBC) coverage of the U.S.-China semiconductor war.
+
+## What it does
+
+- Loads and parses plain text and JSON sources, with stop-word and punctuation cleaning and error handling for bad files
+- Computes word counts, average word length and sentiment for each source
+- Visualizes the comparison with word clouds, a Sankey diagram, and sentiment charts
+
+## Stack
+
+Python (object-oriented framework), TextBlob for sentiment, WordCloud, matplotlib, Plotly
+
+## Run it
+
+```bash
+python textastic_app.py
+```
+
+## Files
 
 
 ## textastic_app.py - 
